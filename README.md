@@ -54,14 +54,6 @@ Developing document analysis and verification workflows using **OCR, vision-lang
 
 ---
 
-## GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=CVanzetta&show_icons=true&theme=tokyonight" alt="GitHub stats">
-</p>
-
----
-
 ## About Me
 
 - **Software Engineer** at Fortil
